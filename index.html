@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Botón contacto · Centro · Detalles de amor</title>
+  <title>Botón WhatsApp · Centro · Detalles de amor</title>
   <style>
     /* Reset absoluto: sin márgenes, sin padding, sin barras */
     * {
@@ -13,7 +13,7 @@
     }
 
     body {
-      background: #fff9f9;  /* fondo blanco con un suspiro de rosa */
+      background: #fff9f9;
       background: radial-gradient(circle at 50% 40%, #fff5f5 0%, #ffffff 80%);
       font-family: 'Georgia', 'Times New Roman', 'Playfair Display', serif;
       display: flex;
@@ -47,8 +47,9 @@
     .frase-principal {
       font-size: 2.8rem;
       font-weight: 400;
-      color: #a5385b;
-      color: linear-gradient(145deg, #b3405a, #912a4a);
+      background: linear-gradient(145deg, #b3405a, #912a4a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
       margin-bottom: 0.5rem;
       letter-spacing: 3px;
       line-height: 1.2;
@@ -81,14 +82,14 @@
     }
 
     /* Botón con estilo romántico y elegante */
-    .btn-contactar {
+    .btn-whatsapp {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 15px;
       
       /* Estilo amoroso, profundo, como un atardecer */
-      background: linear-gradient(145deg, #c45a6b, #b03a4a);
+      background: linear-gradient(145deg, #25D366, #128C7E);
       border: none;
       border-radius: 70px;
       padding: 1.5rem 4.5rem;
@@ -100,26 +101,26 @@
       text-decoration: none;
       text-transform: uppercase;
       
-      box-shadow: 0 20px 35px -8px rgba(160, 60, 80, 0.4);
+      box-shadow: 0 20px 35px -8px rgba(37, 211, 102, 0.3);
       transition: 0.25s ease;
       
-      border: 1px solid rgba(255, 220, 220, 0.5);
+      border: 1px solid rgba(255, 255, 255, 0.3);
       cursor: pointer;
       line-height: 1;
       font-family: 'Montserrat', 'Segoe UI', sans-serif;
     }
 
-    .btn-contactar:hover {
-      background: linear-gradient(145deg, #b04555, #9c3342);
+    .btn-whatsapp:hover {
+      background: linear-gradient(145deg, #20b859, #0e6b5e);
       transform: scale(1.03);
-      box-shadow: 0 28px 42px -10px #753a44;
-      border-color: rgba(255, 200, 210, 0.8);
+      box-shadow: 0 28px 42px -10px #075E54;
+      border-color: rgba(255, 255, 255, 0.5);
     }
 
     .whatsapp-icon {
       width: 0.95em;
       height: 0.95em;
-      filter: drop-shadow(0 3px 3px rgba(80, 20, 20, 0.2));
+      filter: drop-shadow(0 3px 3px rgba(0, 0, 0, 0.2));
     }
 
     /* Pequeña frase al pie - susurro */
@@ -149,7 +150,7 @@
     @media (max-width: 600px) {
       .frase-principal { font-size: 2rem; }
       .detalle-amor { font-size: 1.2rem; }
-      .btn-contactar { font-size: 1.8rem; padding: 1.2rem 2.5rem; }
+      .btn-whatsapp { font-size: 1.8rem; padding: 1.2rem 2.5rem; }
     }
   </style>
 </head>
@@ -171,13 +172,16 @@
       </div>
     </div>
     
-    <!-- Botón de contacto con WhatsApp y número personalizado -->
-    <a href="tel:950196501" class="btn-contactar">
+    <!-- BOTÓN QUE ABRE WHATSAPP DIRECTAMENTE -->
+    <!-- Reemplaza el número 950196501 con el número de WhatsApp deseado -->
+    <a href="https://wa.me/51950196501?text=¡Hola%20mi%20amor!%20🌸%20Te%20escribo%20desde%20tu%20detalle%20especial%20en%20la%20web." 
+       class="btn-whatsapp" 
+       target="_blank">
       <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
         <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766 0 1.052.285 2.052.827 2.949l.191.339-.555 2.046 2.124-.556.304.17c.882.5 1.893.768 2.918.767h.002c3.18 0 5.767-2.587 5.768-5.767 0-3.181-2.586-5.768-5.767-5.768h-.044zm0 10.52h-.002c-.904 0-1.79-.242-2.562-.698l-.396-.236-1.586.416.425-1.556-.24-.398c-.48-.8-.735-1.715-.735-2.654.001-2.648 2.155-4.802 4.805-4.802 2.649 0 4.803 2.154 4.803 4.802 0 2.649-2.154 4.803-4.803 4.803z"/>
         <path d="M12 2C6.486 2 2 6.486 2 12c0 1.955.569 3.776 1.553 5.331L2.058 22l4.78-1.448C8.279 21.444 10.064 22 12 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18c-1.665 0-3.282-.478-4.666-1.378l-.336-.201-2.838.86.866-2.793-.179-.346C4.52 15.022 4 13.553 4 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
       </svg>
-      CONTACTAR
+      ESCRIBIRME
     </a>
     
     <!-- Pequeño detalle extra, como un suspiro -->
